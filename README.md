@@ -4,14 +4,14 @@ LearnMate pairs its existing illustrated landing page with a React learning work
 
 ## Open the app
 
-- **Live prototype:** [learnmate-ai-fullstack.onrender.com](https://learnmate-ai-fullstack.onrender.com/)
-- **Public landing page:** `/`
-- **Learner workspace:** `/workspace`
-- **API reference:** `/docs`
-- **Health check:** `/api/v1/health`
+- **LearnMate AI website (Vercel):** [learnmate-ai-one.vercel.app](https://learnmate-ai-one.vercel.app/)
+- **Full-stack Render deployment:** [learnmate-ai-fullstack.onrender.com](https://learnmate-ai-fullstack.onrender.com/)
+- **Learner workspace:** `/workspace` on either deployment
+- **API reference:** [Render `/docs`](https://learnmate-ai-fullstack.onrender.com/docs)
+- **Health check:** [Render `/api/v1/health`](https://learnmate-ai-fullstack.onrender.com/api/v1/health)
 - **Science library:** 710 chemistry and 615 physics records are available to the AI tutor, assessments, resource library, and academic concept-map generator. They remain labeled unverified until reviewed. The supplied biology file is retained in the import status as needing normalization and is not used as a factual source.
 
-The public landing page at `/` is retained. The React workspace and Python API are served from the same Render web service.
+The Vercel deployment serves the public landing page and React workspace, and forwards `/api/*` requests to the Render API. The Render web service also serves the landing page, workspace, and Python API from one origin.
 
 ## Features
 
